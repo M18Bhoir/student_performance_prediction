@@ -1,0 +1,9 @@
+Dataset,Model,MAE,MSE,RMSE,R2
+Baseline,Linear Regression,6.886,72.335,8.505,0.701
+Baseline,Decision Tree,11.141,196.02,14.001,0.19
+Baseline,Random Forest,7.464,84.164,9.174,0.652
+Baseline,Gradient Boosting,7.279,79.883,8.938,0.67
+Engineered,Linear Regression,6.866,71.775,8.472,0.704
+Engineered,Decision Tree,10.465,162.451,12.746,0.329
+Engineered,Random Forest,7.492,85.651,9.255,0.646
+Engineered,Gradient Boosting,7.34,82.231,9.068,0.66
